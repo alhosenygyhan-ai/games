@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="game.css">
+  <title>Game</title>
+</head>
+
+<body>
+  <div class="click-one">
+    <button class="one"></button>
+    <button class="two"></button>
+    <button class="three"></button>
+    <button class="four"></button>
+  </div>
+  <button class="click-two"></button>
+  <div class="o"> <div class="solid1"></div></div>
+  
+  <div class="result">
+    <span class="Mm">0</span>:
+    <span class="MM">0</span>
+  </div>
+  
+  <div class="t">
+    <div class="solid2"></div>
+  </div>
+  <button class="click-three"></button>
+  <div class="click-four">
+    <button class="elev"></button>
+    <button class="tx"></button>
+    <button class="ab"></button>
+    <button class="so"></button>
+  </div>
+  
+ <script src="game.js"></script>
+</body>
+
+</html>
